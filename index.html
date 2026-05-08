@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#efeeea",
+                    "tertiary-fixed": "#e5e4ca",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#444937",
+                    "on-primary-fixed": "#390c00",
+                    "on-primary-container": "#fffbff",
+                    "on-background": "#1b1c1a",
+                    "primary-container": "#b95836",
+                    "tertiary": "#5d5d49",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e4e2de",
+                    "tertiary-fixed-dim": "#c8c8af",
+                    "inverse-primary": "#ffb59d",
+                    "surface": "#fbf9f5",
+                    "primary": "#9a4121",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#e0e5cc",
+                    "on-surface": "#1b1c1a",
+                    "on-secondary-fixed": "#191d0e",
+                    "surface-variant": "#e4e2de",
+                    "tertiary-container": "#757660",
+                    "outline": "#89726b",
+                    "primary-fixed-dim": "#ffb59d",
+                    "on-surface-variant": "#56423c",
+                    "secondary-container": "#e0e5cc",
+                    "surface-container-low": "#f5f3ef",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#5c614d",
+                    "surface-dim": "#dbdad6",
+                    "surface-bright": "#fbf9f5",
+                    "on-primary-fixed-variant": "#7d2c0d",
+                    "on-tertiary": "#ffffff",
+                    "background": "#fbf9f5",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#626753",
+                    "outline-variant": "#dcc1b8",
+                    "secondary-fixed-dim": "#c4c9b1",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#ffffd8",
+                    "on-tertiary-fixed": "#1c1d0c",
+                    "surface-tint": "#9d4323",
+                    "on-tertiary-fixed-variant": "#474835",
+                    "surface-container-high": "#eae8e4",
+                    "primary-fixed": "#ffdbd0",
+                    "inverse-surface": "#30312e",
+                    "inverse-on-surface": "#f2f0ed"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1200px",
+                    "margin": "32px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-md": ["EB Garamond"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { background-color: #fbf9f5; color: #1b1c1a; }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- TopNavBar -->
+<nav class="bg-surface/95 dark:bg-surface-dim/95 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant dark:border-tertiary-container/30">
+<div class="flex justify-between items-center h-20 px-margin max-w-container mx-auto">
+<div class="text-headline-md font-headline-md font-semibold text-primary dark:text-primary-fixed-dim">
+                L'Artisan Cuisine
+            </div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed hover:opacity-80 transition-all duration-300" href="#">我們的故事</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-label-md hover:text-primary dark:hover:text-primary-fixed hover:opacity-80 transition-all duration-300" href="#">精選菜單</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-label-md hover:text-primary dark:hover:text-primary-fixed hover:opacity-80 transition-all duration-300" href="#">線上訂位</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-label-md hover:text-primary dark:hover:text-primary-fixed hover:opacity-80 transition-all duration-300" href="#">店鋪位置</a>
+<button class="ml-4 px-6 py-2 bg-primary text-on-primary font-label-md rounded-lg active:scale-95 transition-transform duration-200">立即預約</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary">menu</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-resolution close-up of a master chef's hands artfully plating a gourmet dish in a dimly lit, upscale kitchen. The scene is filled with warm, golden ambient lighting that highlights the steam rising from the fresh ingredients. The overall aesthetic is one of artisanal professionalism, featuring deep terracotta tones and soft olive shadows, creating a mood of quiet hunger and sophisticated luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR2C8eN6Fha4V_xfynXXTuAKhfwapcYR0sVHOkTBboHmM4rVGVCu1myENvyYIaTrafvTufibSFeyCOz7b1yYs-vJ_XRKdy169pqsX8daGpqr7C9DhCzdQyREf65cuYi5cgleQ5jIIyTTjqZn0oxQtWfj7jwf9y66_bu28n__QHmhSIx5IXvBdpSGOlk70gy8o2TYct6P1FWP2uBPCFqOHEwno2BaVX-t_0HQ_GrGKpR2ZpGarOVgoFAwxWpCgP-9a0XVydQkl11QGQ"/>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 text-center px-margin max-w-4xl">
+<h1 class="text-display-lg font-display-lg text-white mb-6 drop-shadow-lg">匠心廚藝，傳承味蕾</h1>
+<p class="text-body-lg font-body-lg text-white/90 mb-10 leading-relaxed max-w-2xl mx-auto">
+                在 L'Artisan Cuisine，我們深信每一道佳餚都是一段故事。結合在地時令食材與法式烹飪工藝，為您呈現純粹而深刻的感官體驗。
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="px-8 py-4 bg-primary text-on-primary text-label-md font-label-md rounded-lg shadow-xl active:scale-95 transition-transform">探索菜單</button>
+<button class="px-8 py-4 border-2 border-white text-white text-label-md font-label-md rounded-lg bg-white/10 backdrop-blur-sm active:scale-95 transition-transform">關於我們</button>
+</div>
+</div>
+</section>
+<!-- Philosophy & Signature Dishes (Features) -->
+<section class="py-24 px-margin bg-surface">
+<div class="max-w-container mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center mb-24">
+<div class="order-2 md:order-1">
+<span class="text-primary font-label-md uppercase tracking-widest block mb-4">Our Philosophy</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-6">風土與匠心的共鳴</h2>
+<p class="text-body-lg text-on-surface-variant mb-6">
+                        我們與在地農場緊密合作，尊重每一季度的土地饋贈。每一份食材在進入廚房之前，都經過主廚嚴苛的親自篩選，確保其品質能承載我們對味覺的極致追求。
+                    </p>
+<p class="text-body-lg text-on-surface-variant">
+                        不僅是烹飪，更是一場關於平衡的藝術——在傳統技法與創新思維之間，找尋那抹最令人動容的鮮甜。
+                    </p>
+</div>
+<div class="order-1 md:order-2">
+<div class="relative group">
+<div class="absolute -inset-4 border-2 border-outline-variant rounded-xl -z-10 group-hover:inset-0 transition-all duration-500"></div>
+<img class="w-full aspect-[4/5] object-cover rounded-xl shadow-lg" data-alt="A minimalist overhead shot of fresh, organic vegetables and rustic herbs laid out on a clean, light-colored wooden surface. The lighting is soft, natural, and airy, emphasizing the vibrant greens of the kale and the earthy oranges of heritage carrots. The composition is editorial and clean, reflecting a farm-to-table philosophy with a warm, artisanal aesthetic consistent with the brand's sophisticated identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7KUkBIXHcZptDGMwftsDmAgkEEHnKv01idEH01_s4gTYktZYcymYCFn722WYaavqpEsUdz-DJ25XmKtsUtlGAN301QtIK-BshKb7DsGQOBIBmSB60Ki6oJNFgdDSJXtTFlMM6oH1lrqM5AES-OBlXJqsjYtOsCAvxiGhNTwzg2iCMIlu-r2uQqSzdFvrgm708nZ51LHI0J3HJHTvuLcMkNkIBBEmPTUiimoWjWrMQOxwom40UyxfrKVoC-qnJmeDFXrniE8yeB4nO"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 border-2 border-outline-variant rounded-xl -z-10 group-hover:inset-0 transition-all duration-500"></div>
+<img class="w-full aspect-[4/5] object-cover rounded-xl shadow-lg" data-alt="A beautifully plated signature dish featuring seared lamb loin with a delicate herb crust, served alongside vibrant vegetable purées and microgreens. The plating is artistic and precise, captured with high-end food photography techniques. The lighting is focused and warm, casting soft shadows that highlight the textures of the meat and the richness of the terracotta-hued sauce." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKjbfuODXxrf127HjTkYgvA3iB9035LrDMWXmEfzd6rMWRbj2eu2jVVR4rHlXKVt1et-YFmSC489sSjEszlOZZVxER9XZx0SsjZA8x9Nix8A_GJ1aYmkbB-jM1xbF9BsxuSDHnBfvBdHVSS_PhhoCA_A0VsT0ivt0OY_CVHO2P5zP0bmK_21LPJsCKxW0959dLFQrCl0Fuh_xHX7c7q26PRJ0GbMtvypHstB2oy3N4y5vptQ6TMg9fmEdrhpL-rJd7VbhYVYdrussR"/>
+</div>
+<div>
+<span class="text-primary font-label-md uppercase tracking-widest block mb-4">Signature Dishes</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-6">招牌傑作</h2>
+<p class="text-body-lg text-on-surface-variant mb-6">
+                        從靈感到餐盤，每一道招牌菜都經過無數次的調試與昇華。我們的經典「香草脆皮羊排」與「手工松露寬麵」，不僅是味蕾的饗宴，更是主廚對極致工藝的致敬。
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="text-body-md font-bold">每日手工揉製麵條，保留最原始的麥香與嚼勁。</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span class="text-body-md font-bold">嚴選進口黑松露，現場現刨，香氣馥郁迷人。</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Gallery -->
+<section class="py-24 px-margin bg-surface-container-low">
+<div class="max-w-container mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-4">精選菜單</h2>
+<div class="w-24 h-1 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Item 1 -->
+<div class="group border border-tertiary-container/20 rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A close-up shot of hand-crafted truffle pasta with rich creamy sauce and shaved black truffles on top. The dish is presented in a shallow white ceramic bowl, set against a dark olive background. The warm, focused lighting accentuates the silky texture of the pasta and the earthy quality of the truffles, creating a feeling of indulgence and high-end culinary artistry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1I4xYMDKfhVh7r6ESOzHwdt83i03G1yD_BSKJ6gDmrSipmUI-36npHCkj6c7Uw6E86WrZuQAHExoGi-5KH8utbwbxfDD1xFYNgfbIuY8dY27hPVXG-8x9t_pEPTKlBmL0DNwgc0LmOjjOmqoigo3lPT0jeb8utVndEVzHgucF3QphtW6HUuAtP45eCVT1EHmS3vv_Ey8Jg_hKA7fSlFDYqdpDqMT_C2ZQuB5q1eZ9DAde9yf1Gy-e4PJkCoaGmExqEOXiBdzr2_ma"/>
+<div class="absolute top-4 right-4 bg-surface/90 px-3 py-1 rounded text-primary font-bold text-label-md shadow-sm">NT$ 880</div>
+</div>
+<div class="p-6">
+<h3 class="text-headline-md font-headline-md mb-2">手作黑松露寬麵</h3>
+<p class="text-body-md text-on-surface-variant">採用義大利 00 號麵粉與土雞蛋黃每日新鮮製作，佐以頂級黑松露醬與鮮奶油調製的濃郁醬汁。</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group border border-tertiary-container/20 rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A perfectly roasted lamb rack with a vibrant green herb crust, served with baby vegetables and a dark wine reduction. The meat is medium-rare, showing a beautiful pink center. The setting is a rustic but elegant restaurant table with linen napkins and warm, soft lighting, capturing the essence of artisanal professionalism and high-quality ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1x5NtXhezzBTM3laXVqg25R8lhMbNcSa5AOuX7w0beT_i5mEF1u7R1FRvZ19iMfkBJlyvUWPnEvaLlnZ2w1k8PSZJXd9vvdk93Tnett2r1JrCYULp4vxe084kKvSS2CsnbNR3tgXtE80HyWgsgHgxPt-UCEYLUYa9_zxOlqNLza8IBDtZ5YHO6heJ5mK7f8ASb801gGb_eQ5Qc7aoQ3svazeiJLJe2ZoLh9iihmHh5R6xhHZIO_IB4f-Zfesnjelwl17C0INc6LFe"/>
+<div class="absolute top-4 right-4 bg-surface/90 px-3 py-1 rounded text-primary font-bold text-label-md shadow-sm">NT$ 1,280</div>
+</div>
+<div class="p-6">
+<h3 class="text-headline-md font-headline-md mb-2">普羅旺斯香草羊排</h3>
+<p class="text-body-md text-on-surface-variant">嚴選紐西蘭法式羊排，表面裹上特製新鮮香草碎與帕瑪森起司烤至酥脆，肉質鮮嫩多汁。</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group border border-tertiary-container/20 rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Freshly baked artisanal sourdough bread with a deeply caramelized crust, placed on a floured wooden baker's peel. The scene is warm and inviting, with flour dust caught in the soft morning light. The background features a brick oven, emphasizing the traditional, artisanal methods used in the kitchen. The colors are warm browns and creamy whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm_1qu9JqGtwKytNOQiL9HxTf71c-pU4Zw2XqSMLDvSsl89vYhfjADfaRTW7vO9Sp0wjQTs95oSyI4pQFmOTEBeIN9mktNbA3xTJFqBbvDGwG6CXqn9hRvjS32FX5yhCAgRuiTP0OPEAsCcml5apkRm4RJfG5TVoRENLzDrZry2fuhL1FM63wyebQoORkhQ6jok-MCrkQTNO1L7WAzC2S3dEARYr_urV5x_7V9XPlC8ngLItBmaKY0IRe_E97lLocc4UYvYhyAOqXA"/>
+<div class="absolute top-4 right-4 bg-surface/90 px-3 py-1 rounded text-primary font-bold text-label-md shadow-sm">NT$ 220</div>
+</div>
+<div class="p-6">
+<h3 class="text-headline-md font-headline-md mb-2">手感石窯歐式麵包</h3>
+<p class="text-body-md text-on-surface-variant">天然酵母低溫發酵 24 小時，於石窯中高溫烘烤，外皮酥脆內裡Q彈，散發迷人發酵香氣。</p>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center">
+<button class="px-10 py-4 border border-secondary text-secondary hover:bg-secondary hover:text-on-secondary transition-all rounded-lg font-headline-md text-xl">檢視完整菜單</button>
+</div>
+</div>
+</section>
+<!-- Location & Map -->
+<section class="py-24 px-margin bg-surface">
+<div class="max-w-container mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-stretch">
+<div class="bg-surface-container p-12 rounded-xl flex flex-col justify-center">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-8">尋訪美味</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+<div>
+<h4 class="font-bold text-body-lg mb-1">店鋪地址</h4>
+<p class="text-on-surface-variant">123 Gourmet Lane, Foodie District<br/>美食區美味路 123 號</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">schedule</span>
+<div>
+<h4 class="font-bold text-body-lg mb-1">營業時間</h4>
+<p class="text-on-surface-variant">週二至週五: 17:30 - 22:00<br/>週六至週日: 11:30 - 15:00, 17:30 - 22:30<br/>每週一公休</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">call</span>
+<div>
+<h4 class="font-bold text-body-lg mb-1">預約電話</h4>
+<p class="text-on-surface-variant">+886 2 1234 5678</p>
+</div>
+</div>
+</div>
+<button class="mt-12 px-8 py-4 bg-primary text-on-primary rounded-lg font-label-md w-fit shadow-lg hover:opacity-90 active:scale-95 transition-all">開啟導航</button>
+</div>
+<div class="rounded-xl overflow-hidden min-h-[400px] shadow-inner relative group">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="A stylized, artistic map view of a sophisticated urban district, presented in an olive and cream color palette. The map features clean, minimalist lines for streets and a distinct terracotta-colored pin marking the location of the restaurant. The visual style is elegant and professional, reminiscent of a boutique travel guide, perfectly aligning with the artisanal professionalism brand identity." data-location="Taipei" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq48SmfZtsczpzhWuROEjPqTzSRLqyRyp1cyxj6yrOCBUS9Vb9hiytTvh7mjfms3-vCA7qBYbmOT9uTi7aFshw_vJeK8RtXbM3tswnJuIOinJ0wY6tYfeJjm-RFoy2mo5PdxcOgG_tDQEYNNcKn45RkxKkeEK85jphungAEJDP6UIS9uqqVkdhd8ZAeM5zRdC5bPzQNV9gvq5643JzvlablxauP1c4ErvN63dlLFVNnGjtCYqwtRkDp90filpqF6ZkeNKbx9EjXxdH"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-white/90 p-6 rounded-full shadow-2xl">
+<span class="material-symbols-outlined text-primary text-4xl" data-weight="fill">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-secondary dark:bg-inverse-surface border-t border-tertiary-container/20">
+<div class="max-w-container mx-auto px-margin py-margin grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-lg font-headline-lg text-on-secondary dark:text-inverse-on-surface mb-6">L'Artisan Cuisine</div>
+<p class="text-secondary-fixed-dim dark:text-surface-variant text-body-md">以靜謐的渴望，鑄就純粹的美味。我們邀請您共赴這場味覺的盛宴。</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-on-secondary font-bold text-lg mb-2">探索更多</h4>
+<a class="text-secondary-fixed-dim dark:text-surface-variant hover:text-primary-fixed dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">我們的起源</a>
+<a class="text-secondary-fixed-dim dark:text-surface-variant hover:text-primary-fixed dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">主廚團隊</a>
+<a class="text-secondary-fixed-dim dark:text-surface-variant hover:text-primary-fixed dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">季節活動</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-on-secondary font-bold text-lg mb-2">服務項目</h4>
+<a class="text-secondary-fixed-dim dark:text-surface-variant hover:text-primary-fixed dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">私人包廂</a>
+<a class="text-secondary-fixed-dim dark:text-surface-variant hover:text-primary-fixed dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">職涯機會</a>
+<a class="text-secondary-fixed-dim dark:text-surface-variant hover:text-primary-fixed dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">隱私權條款</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-on-secondary font-bold text-lg mb-2">訂閱最新消息</h4>
+<p class="text-secondary-fixed-dim dark:text-surface-variant text-sm mb-4">獲取季節新菜單與限定活動通知。</p>
+<div class="flex border-b border-tertiary-container/30 pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-on-secondary placeholder:text-secondary-fixed-dim/50 w-full font-label-md" placeholder="您的電子郵件" type="email"/>
+<button class="text-on-secondary hover:text-primary-fixed transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="flex gap-4 mt-6">
+<a class="text-on-secondary hover:text-primary-fixed transition-all" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-secondary hover:text-primary-fixed transition-all" href="#"><span class="material-symbols-outlined">thumb_up</span></a>
+<a class="text-on-secondary hover:text-primary-fixed transition-all" href="#"><span class="material-symbols-outlined">public</span></a>
+</div>
+</div>
+</div>
+<div class="max-w-container mx-auto px-margin py-8 border-t border-tertiary-container/10">
+<p class="text-center text-secondary-fixed-dim dark:text-surface-variant text-body-md">
+                © 2024 L'Artisan Cuisine. Crafted with quiet hunger.
+            </p>
+</div>
+</footer>
+</body></html>
